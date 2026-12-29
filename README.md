@@ -155,3 +155,6 @@ Login is rate-limited (5 per minute): wait a minute between two demo scripts.
 - Saved contacts are kept in the browser, per account: the API has no route for them.
 - No self-service password reset: see `docs/api-conventions.md` for the documented procedure.
 - No advanced matching, no mobile application, no complete reporting workflow.
+## AI Usage Disclosure
+
+AI usage on this project was heavy; PR reviews and project management were still done by hand.
